@@ -1,0 +1,20 @@
+{
+  "file_path": "/tspool/backup/homeassistant",
+  "mode": "json",
+  "stage": "both",
+  "batch_size": 10000,
+  "ch_host": "localhost",
+  "ch_port": 9000,
+  "ch_user": "default",
+  "ch_password": "",
+  "ch_database": "homeassistant",
+  "table": "influx_json",
+  "time_type": "DateTime64(9, 'UTC')",
+  "engine": "MergeTree",
+  "partition_by": "toYYYYMM(time)",
+  "order_by": "time",
+  "execute_ddl": false,
+  "no_prompt": false,
+  "debug": false,
+  "read_timeout": "60s"
+}
